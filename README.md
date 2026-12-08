@@ -1,2 +1,3 @@
 # AI-Based-Intelligent-Anomaly-Detection-for-5G-Networks
 Hybrid GraphSAGE–Transformer framework for multi-class 5G-NIDD network anomaly classification, SHAP explainability, and rule-based recovery recommendations.
+Dataset link: https://download.fairdata.fi:443/download?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTY5OTM0MzksImRhdGFzZXQiOiI5ZDEzZWYyOC0yY2E3LTQ0YjAtOTk1MC0yMjUzNTlhZmFjNjUiLCJmaWxlIjoiL0NvbWJpbmVkLnppcCIsInByb2plY3QiOiIyMDA2OTM4IiwicmFuZG9tX3NhbHQiOiI4NzM3YmUyZSJ9.xm8FZsvMZ7ooWzAgpAy_C9Bk1oN24w2rVdpyxhALe-o
